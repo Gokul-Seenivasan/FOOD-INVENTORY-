@@ -1,2 +1,2 @@
-# FOOD-INVENTORY-
-Food Inventory and Nearby Institutions Management System is a console-based Core Java application designed to help reduce food waste by tracking perishable stock items, alerting users to upcoming expiry dates, and maintaining a directory of nearby schools and colleges where surplus food can be redirected or distributed.
+# FOOD-INVENTORY
+Households, hostels, restaurants, and institutions frequently experience food wastage due to poor inventory tracking and missed expiry dates. Develop an intelligent system that monitors food inventory, predicts spoilage risks, tracks expiration dates, and recommends optimal consumption or replenishment strategies.
